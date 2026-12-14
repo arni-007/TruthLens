@@ -25,10 +25,6 @@ The system processes video frames, extracts face crops, and analyzes them using 
 - **Explainability:** Grad-CAM heatmaps
 - **Output:** Real/fake classification with confidence scores
 
-## Project Structure
-
-The repository structure may evolve as development progresses. Update this section to match the folders and files in the repository.
-
 ## Project Status
 
-This project is under development. Some features described above may not yet be implemented.
+This project is under development.
